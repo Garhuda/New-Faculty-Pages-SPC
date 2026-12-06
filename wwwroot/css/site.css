@@ -31,10 +31,52 @@ video {
     cursor: pointer;
 }
 
+.faculty-directory {
+    padding: 1.5rem 0 2.5rem;
+}
+
+.faculty-directory h1 {
+    margin-bottom: 1.25rem;
+    font-size: clamp(1.75rem, 4vw, 2.25rem);
+}
+
+.faculty-create-link {
+    margin-bottom: 1.25rem;
+}
+
+.faculty-search {
+    max-width: 26rem;
+    margin-bottom: 1.25rem;
+}
+
+.faculty-table-container {
+    overflow-x: auto;
+    overflow-y: hidden;
+    border: 1px solid var(--border);
+    border-radius: 0.5rem;
+}
+
+.faculty-directory .table {
+    margin-bottom: 0;
+    vertical-align: middle;
+}
+
+.faculty-directory .table thead th {
+    background: var(--light-gray);
+    border-bottom-color: var(--border);
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.faculty-directory .faculty-row:hover > *,
+.faculty-directory .faculty-row:focus > * {
+    background-color: #eaf3f9;
+}
+
 .faculty-row:hover,
 .faculty-row:focus {
-    background: #eaf3f9;
-    outline: none;
+    outline: 2px solid var(--school-blue);
+    outline-offset: -2px;
 }
 
 .site-header {
